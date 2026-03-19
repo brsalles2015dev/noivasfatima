@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fátima Noivas | Alta Costura e Tradição em Jales-SP</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuração Customizada do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nude-light': '#FDFBF9',
+                        'nude': '#F4EBE8',
+                        'nude-dark': '#E6D5D0',
+                        'gold': '#C5A880',
+                        'gold-dark': '#A3865D',
+                        'charcoal': '#3A3A3A',
+                        'rose-light': '#F9EBEC',
+                        'rose': '#E0B0B3',
+                        'rose-dark': '#C49194',
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['"Montserrat"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2)), url('https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2Fnoiva%201.png?alt=media&token=1e403d16-4285-4300-acb4-bdc5a6c3d01b')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos Customizados para Animações e Detalhes -->
+    <style>
+        /* Classes para animação de scroll revelação */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Delay em cascata para grids */
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+
+        /* Efeito de vidro sutil (Glassmorphism) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Correção para iOS Background Fixed */
+        @media (max-width: 1024px) {
+            .bg-fixed-mobile-fix {
+                background-attachment: scroll !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-charcoal bg-nude-light antialiased selection:bg-rose selection:text-white">
+
+    <!-- Configuração do Link do WhatsApp Centralizada -->
+    <script>
+        const whatsappNumber = "5517999999999"; // SUBSTITUA PELO NÚMERO REAL
+        const whatsappMessage = encodeURIComponent("Olá! Visitei o site e gostaria de agendar uma consultoria exclusiva na Fátima Noivas.");
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+    </script>
+
+    <!-- Navbar Fixa -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="font-serif text-2xl tracking-widest text-white transition-colors duration-300" id="logo">
+                FÁTIMA<span class="font-light italic"> Noivas</span>
+            </a>
+            <a href="javascript:void(0)" onclick="window.open(whatsappUrl, '_blank')" class="hidden md:inline-flex items-center gap-2 bg-white/20 hover:bg-white text-white hover:text-charcoal backdrop-blur-sm border border-white/50 px-6 py-2 rounded-full transition-all duration-300 text-sm tracking-wide font-medium" id="nav-btn">
+                <i class="fab fa-whatsapp"></i> Agendar Consultoria
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <!-- Correção Android: Trocado de bg-[length:auto_100%] para bg-cover. Isso garante cobertura total sem "quebrar" laterais. 
+         Posição bg-[position:28%_center] para mostrar as noivas no mobile -->
+    <header class="relative h-[90vh] min-h-[600px] flex items-center bg-hero-pattern bg-no-repeat bg-scroll md:bg-fixed bg-cover bg-[position:28%_center] md:bg-center">
+        <div class="container mx-auto px-6 relative z-10 pt-24 md:pt-20">
+            <div class="max-w-2xl text-white">
+                <span class="block text-sm md:text-base tracking-[0.2em] uppercase mb-4 opacity-90 font-medium">Jales - SP</span>
+                
+                <!-- Ajuste no tamanho da fonte (text-4xl no mobile e text-5xl em telas médias) para não encavalar em Androids mais estreitos -->
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-7xl leading-normal md:leading-tight mb-4 sm:mb-6 reveal">
+                    O vestido do seu <br/><span class="italic text-gold-dark text-white/90">"Sim"</span> começa aqui.
+                </h1>
+                
+                <p class="text-base sm:text-lg md:text-xl font-light opacity-90 mb-6 sm:mb-8 leading-relaxed reveal reveal-delay-1 max-w-lg">
+                    Há mais de 30 anos, vestimos sonhos com elegância, caimento impecável e a segurança que você merece no dia mais importante da sua vida.
+                </p>
+                
+                <ul class="space-y-3 mb-10 text-sm md:text-base font-light reveal reveal-delay-2">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-sparkles text-gold"></i> Consultoria de estilo especializada</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-scissors text-gold"></i> Ajustes de alta costura para um caimento perfeito</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-heart text-gold"></i> Experiência acolhedora e sem estresse</li>
+                </ul>
+
+                <div class="flex flex-col sm:flex-row gap-4 reveal reveal-delay-3">
+                    <a href="javascript:void(0)" onclick="window.open(whatsappUrl, '_blank')" class="inline-flex justify-center items-center gap-2 bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full transition-all duration-300 text-sm tracking-wider font-semibold shadow-lg shadow-gold/30 hover:shadow-gold-dark/40 transform hover:-translate-y-1">
+                        Agendar minha consultoria exclusiva
+                    </a>
+                </div>
+                
+                <div class="mt-8 text-xs opacity-70 flex items-center gap-2 reveal reveal-delay-3">
+                    <i class="fa-solid fa-location-dot"></i> Rua Quatorze, 2562 – Centro, Jales - SP
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. SOBRE A MARCA -->
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-rose rounded-full mix-blend-multiply filter blur-3xl opacity-30 transform translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-gold/10 rounded-full mix-blend-multiply filter blur-3xl opacity-50 transform -translate-x-1/2 translate-y-1/2"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Imagem da Equipe Ajustada com Moldura Invertida -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <div class="relative">
+                        <div class="absolute inset-0 border-2 border-gold/30 rounded-b-full translate-x-4 translate-y-4"></div>
+                        <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FEquipe.png?alt=media&token=a42e5029-a1f6-47a9-bc77-c3e87a528ebd" alt="Equipe Fátima Noivas" class="relative z-10 w-full rounded-b-full object-cover object-top aspect-square shadow-xl bg-nude-light">
+                    </div>
+                </div>
+                
+                <!-- Texto -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <span class="text-gold font-semibold tracking-widest text-sm uppercase mb-2 block">Nossa História</span>
+                    <h2 class="font-serif text-4xl md:text-5xl mb-6 text-charcoal leading-tight">Mais de 30 anos de Tradição, <span class="italic text-gold-dark">Fé e Alta Costura</span></h2>
+                    
+                    <div class="space-y-6 text-gray-600 leading-relaxed font-light">
+                        <p>A história da Fátima Noivas começou com muita fé, um único vestido e um propósito inegociável: ver os olhos de uma noiva brilharem diante do espelho.</p>
+                        <p>Ao longo de três décadas, transformamos aquele único vestido no acervo mais completo e desejado de Jales e região. Nós sabemos que a escolha do traje envolve ansiedade e altas expectativas. Por isso, nossa missão vai muito além de vestir; nós entregamos tranquilidade, pontualidade e excelência em cada ponto de costura.</p>
+                        <p class="font-medium text-charcoal text-lg italic border-l-4 border-gold pl-6 py-2 my-8">
+                            "Aqui, você tem a segurança de ser cuidada por quem já realizou milhares de sonhos."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VÍDEO DE IMPACTO - SHOWCASE -->
+    <section class="py-24 bg-rose-light/30 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-gold font-semibold tracking-widest text-sm uppercase mb-2 block">Detalhes que encantam</span>
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-charcoal">A arte da alta costura em <span class="italic text-rose-dark">movimento</span></h2>
+                <p class="text-gray-600 font-light">Aprecie a fluidez, o brilho das pedrarias e o caimento impecável de nossas criações exclusivas.</p>
+            </div>
+            
+            <div class="max-w-md w-full mx-auto reveal reveal-delay-1 relative rounded-3xl p-2 md:p-3 bg-white/60 backdrop-blur-md border border-white shadow-2xl group">
+                <!-- Detalhe decorativo dourado -->
+                <div class="absolute -inset-1 border border-gold/50 rounded-3xl transform -rotate-2 pointer-events-none hidden md:block transition-transform duration-700 group-hover:rotate-0"></div>
+                
+                <div class="relative rounded-2xl overflow-hidden bg-nude shadow-inner aspect-[9/16]">
+                    <video id="mainVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover cursor-pointer">
+                        <source src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FCria%C3%A7%C3%A3o_de_V%C3%ADdeo_Profissional_de_Vestido.mp4?alt=media&token=ab96e38f-1adb-477f-9629-99e7300809ea" type="video/mp4">
+                    </video>
+                </div>
+                <p class="text-[10px] text-center mt-2 text-gray-400 md:hidden italic">Toque no vídeo para controles</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. NOSSO ACERVO -->
+    <section class="py-24 bg-nude-light">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-gold font-semibold tracking-widest text-sm uppercase mb-2 block">Coleções</span>
+                <h2 class="font-serif text-4xl md:text-5xl mb-4">Vestimos o seu sonho em todos os detalhes</h2>
+                <p class="text-gray-600 font-light">Da noiva deslumbrante aos convidados mais elegantes, temos o traje perfeito para cada papel na sua história.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card Noivas -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg reveal reveal-delay-1 aspect-[3/4]">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2Fnoiva%202.png?alt=media&token=651aa67a-83a1-4d93-8771-096eee6f145b" alt="Noivas Exclusivas" class="w-full h-full object-cover object-[75%_center] transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/30 to-transparent flex flex-col justify-end p-8 text-white">
+                        <h3 class="font-serif text-2xl mb-2 flex items-center gap-2"><i class="fa-solid fa-ring text-gold text-sm"></i> Noivas Exclusivas</h3>
+                        <p class="font-light text-sm opacity-90 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Modelos que vão do clássico romântico ao moderno minimalista, seguindo tendências mundiais.</p>
+                    </div>
+                </div>
+
+                <!-- Card Noivos -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg reveal reveal-delay-2 aspect-[3/4]">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FGemini_Generated_Image_g2ldd2g2ldd2g2ld.png?alt=media&token=07af3f4c-ed93-45e2-99cc-6b6bf588354e" alt="Noivos e Padrinhos" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/30 to-transparent flex flex-col justify-end p-8 text-white">
+                        <h3 class="font-serif text-2xl mb-2 flex items-center gap-2"><i class="fa-solid fa-user-tie text-gold text-sm"></i> Noivos e Padrinhos</h3>
+                        <p class="font-light text-sm opacity-90 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Ternos e trajes a rigor com cortes precisos e tecidos de alta qualidade.</p>
+                    </div>
+                </div>
+
+                <!-- Card Madrinhas -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg reveal reveal-delay-3 aspect-[3/4]">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FGemini_Generated_Image_5j5z8r5j5z8r5j5z.png?alt=media&token=9b668a18-7240-4b93-bf1b-8beaf7676a45" alt="Madrinhas e Convidadas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 object-top">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/30 to-transparent flex flex-col justify-end p-8 text-white">
+                        <h3 class="font-serif text-2xl mb-2 flex items-center gap-2"><i class="fa-solid fa-champagne-glasses text-gold text-sm"></i> Madrinhas e Convidadas</h3>
+                        <p class="font-light text-sm opacity-90 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Uma paleta de cores completa e modelagens que valorizam todos os biotipos.</p>
+                    </div>
+                </div>
+
+                <!-- Card Formaturas e Debutantes -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg reveal reveal-delay-1 aspect-[3/4] lg:col-start-2 lg:col-span-1">
+                     <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FGemini_Generated_Image_9v8we59v8we59v8w.png?alt=media&token=8fbc2651-0cbf-4186-beee-53c7f48b11fc" alt="Formaturas e Debutantes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                     <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/30 to-transparent flex flex-col justify-end p-8 text-white">
+                         <h3 class="font-serif text-2xl mb-2 flex items-center gap-2"><i class="fa-solid fa-star text-gold text-sm"></i> Formaturas e Debutantes</h3>
+                         <p class="font-light text-sm opacity-90 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Brilho, pedrarias e fluidez para a sua noite de protagonista.</p>
+                     </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 reveal">
+                 <a href="javascript:void(0)" onclick="window.open(whatsappUrl, '_blank')" class="inline-flex items-center gap-2 text-gold-dark hover:text-charcoal font-medium transition-colors duration-300 border-b border-gold hover:border-charcoal pb-1">
+                    Ver todos os modelos com uma consultora <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DIFERENCIAIS -->
+    <section class="py-24 bg-rose-light relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-charcoal">Por que as noivas confiam de <span class="italic text-rose-dark">olhos fechados</span> na Fátima Noivas?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Item 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-white/50 hover:shadow-md transition-shadow duration-300 flex gap-6 items-start reveal reveal-delay-1">
+                    <div class="bg-rose-light text-rose-dark p-4 rounded-full flex-shrink-0">
+                        <i class="fa-solid fa-calendar-check text-2xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-xl font-semibold mb-3">Tranquilidade e Pontualidade</h4>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed">Sabemos que prazos são sagrados. Garantimos a entrega do seu vestido impecável, higienizado e rigorosamente na data combinada. Sem surpresas, sem estresse.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-white/50 hover:shadow-md transition-shadow duration-300 flex gap-6 items-start reveal reveal-delay-2">
+                    <div class="bg-rose-light text-rose-dark p-4 rounded-full flex-shrink-0">
+                        <i class="fa-solid fa-ruler-combined text-2xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-xl font-semibold mb-3">Ajustes Perfeitos</h4>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed">Nossas costureiras são especialistas em modelagem. Adaptamos o vestido para que ele abrace o seu corpo como se tivesse sido feito exclusivamente para você.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-white/50 hover:shadow-md transition-shadow duration-300 flex gap-6 items-start reveal reveal-delay-1">
+                    <div class="bg-rose-light text-rose-dark p-4 rounded-full flex-shrink-0">
+                        <i class="fa-solid fa-gem text-2xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-xl font-semibold mb-3">Curadoria de Tendências</h4>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed">Um olhar sempre atento à moda nupcial internacional, garantindo que você experimente vestidos modernos, fluidos, brilhantes e sofisticados.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-white/50 hover:shadow-md transition-shadow duration-300 flex gap-6 items-start reveal reveal-delay-2">
+                    <div class="bg-rose-light text-rose-dark p-4 rounded-full flex-shrink-0">
+                        <i class="fa-solid fa-handshake-angle text-2xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-xl font-semibold mb-3">Consultoria Sincera</h4>
+                        <p class="text-gray-600 font-light text-sm leading-relaxed">Não empurramos vestidos. Nossa equipe ouve seus desejos, entende o formato do seu corpo e o estilo da sua cerimônia para indicar o modelo que mais te valoriza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. NOSSO NOVO ESPAÇO -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <!-- Imagem -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FIMG_7382.JPG?alt=media&token=84acf91e-1d11-446f-a81c-eb8193a183d1" alt="Novo ateliê Fátima Noivas" class="w-full rounded-2xl shadow-2xl object-cover aspect-video lg:aspect-square">
+                </div>
+                
+                <!-- Texto -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="font-serif text-4xl md:text-5xl mb-6 text-charcoal leading-tight">O cenário perfeito para a sua <span class="italic text-gold-dark">escolha</span></h2>
+                    
+                    <div class="space-y-6 text-gray-600 leading-relaxed font-light mb-8">
+                        <p>Para celebrar nossos 30 anos, preparamos uma "casa nova" pensada 100% no seu conforto e na sua privacidade.</p>
+                        <p>Nosso novo espaço conta com provadores amplos, iluminação ideal para você ver cada detalhe da renda e pedraria, e um ambiente climatizado para que você e seus acompanhantes desfrutem de um momento emocionante, leve e inesquecível.</p>
+                    </div>
+
+                    <div class="glass-card p-6 rounded-xl inline-block">
+                        <p class="font-medium text-charcoal flex items-center gap-3">
+                            <i class="fa-solid fa-map-location-dot text-gold text-xl"></i>
+                            Rua Quatorze, 2562 – Centro, Jales - SP
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PROVA SOCIAL -->
+    <section class="py-24 bg-nude-light bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNlNGRjZDEiIGZpbGwtb3BhY2l0eT0iMC40Ii8+PC9zdmc+')]">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <i class="fa-solid fa-quote-right text-4xl text-gold/30 mb-4 block"></i>
+                <h2 class="font-serif text-4xl mb-4 text-charcoal">Histórias reais, <span class="italic text-gold-dark">noivas impecáveis</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-1 relative">
+                    <div class="flex text-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 font-light italic mb-6 leading-relaxed">"O atendimento da Fátima Noivas me deixou super calma. O vestido ficou perfeito no meu corpo e entregaram antes do prazo. Me senti uma princesa no meu grande dia!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-rose-light text-rose-dark flex items-center justify-center font-serif font-bold text-xl">C</div>
+                        <div>
+                            <p class="font-semibold text-sm text-charcoal">Camila Silva</p>
+                            <p class="text-xs text-gray-400">Casou-se em Nov/2023</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-2 relative">
+                    <div class="flex text-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 font-light italic mb-6 leading-relaxed">"A consultoria foi incrível. Elas entenderam exatamente o que eu queria, mesmo quando eu não sabia explicar direito. Os ajustes foram tão perfeitos que o vestido parecia uma segunda pele."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-rose-light text-rose-dark flex items-center justify-center font-serif font-bold text-xl">A</div>
+                        <div>
+                            <p class="font-semibold text-sm text-charcoal">Aline Mendes</p>
+                            <p class="text-xs text-gray-400">Casou-se em Set/2023</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-3 relative">
+                    <div class="flex text-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 font-light italic mb-6 leading-relaxed">"Não só o meu vestido de noiva, mas o terno do meu marido e os vestidos das madrinhas foram da Fátima. A qualidade e o cuidado com cada peça são incomparáveis na região."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-rose-light text-rose-dark flex items-center justify-center font-serif font-bold text-xl">M</div>
+                        <div>
+                            <p class="font-semibold text-sm text-charcoal">Mariana Costa</p>
+                            <p class="text-xs text-gray-400">Casou-se em Dez/2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CTA FINAL -->
+    <section class="py-24 bg-charcoal text-white text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://firebasestorage.googleapis.com/v0/b/conecta-web-digital.firebasestorage.app/o/noivasfatima%2FIMG_7394.JPG?alt=media&token=e9b5f584-3076-438f-98f6-a2dd5b9a674a')] bg-cover bg-center mix-blend-overlay"></div>
+        <div class="container mx-auto px-6 relative z-10 reveal">
+            <h2 class="font-serif text-4xl md:text-5xl mb-6 max-w-2xl mx-auto leading-tight">O seu vestido ideal já está <span class="italic text-gold">esperando por você.</span></h2>
+            <p class="text-gray-300 font-light mb-10 max-w-xl mx-auto">Não deixe a escolha mais importante do seu casamento para depois. Garanta a disponibilidade dos melhores modelos agendando sua visita ao nosso novo ateliê.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="javascript:void(0)" onclick="window.open(whatsappUrl, '_blank')" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full transition-all duration-300 text-sm tracking-wider font-semibold shadow-lg shadow-gold/20 transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-lg"></i> Falar com uma consultora
+                </a>
+                <a href="https://maps.google.com/?q=Rua+Quatorze,+2562+Centro+Jales+SP" target="_blank" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-transparent border border-white/30 hover:bg-white/10 text-white px-8 py-4 rounded-full transition-all duration-300 text-sm tracking-wider font-medium">
+                    <i class="fa-solid fa-location-arrow"></i> Ver rota para a loja
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-12 border-t border-gray-100 text-center">
+        <div class="container mx-auto px-6">
+            <div class="font-serif text-2xl tracking-widest text-charcoal mb-4">
+                FÁTIMA<span class="font-light italic text-gold-dark"> Noivas</span>
+            </div>
+            <p class="text-sm text-gray-500 mb-6 font-light">Elegância e tradição há mais de 30 anos em Jales - SP.</p>
+            <div class="flex justify-center gap-6 mb-8 text-gray-400">
+                <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook text-xl"></i></a>
+            </div>
+            <p class="text-xs text-gray-400 font-light">© 2024 Fátima Noivas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP FLUTUANTE (Conversão Master) -->
+    <a href="javascript:void(0)" onclick="window.open(whatsappUrl, '_blank')" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-[0_4px_14px_rgba(37,211,102,0.4)] hover:scale-110 hover:shadow-[0_6px_20px_rgba(37,211,102,0.6)] transition-all duration-300 z-50 animate-bounce" style="animation-duration: 2s;">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS PARA INTERAÇÕES -->
+    <script>
+        // 1. Efeito Navbar ao rolar a página
+        const navbar = document.getElementById('navbar');
+        const logo = document.getElementById('logo');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-md', 'py-3');
+                navbar.classList.remove('bg-transparent', 'py-4');
+                logo.classList.remove('text-white');
+                logo.classList.add('text-charcoal');
+                const btn = navbar.querySelector('a:last-child');
+                btn.classList.remove('bg-white/20', 'text-white', 'border-white/50');
+                btn.classList.add('bg-gold', 'text-white', 'border-transparent', 'hover:bg-gold-dark');
+            } else {
+                navbar.classList.remove('bg-white', 'shadow-md', 'py-3');
+                navbar.classList.add('bg-transparent', 'py-4');
+                logo.classList.add('text-white');
+                logo.classList.remove('text-charcoal');
+                const btn = navbar.querySelector('a:last-child');
+                btn.classList.add('bg-white/20', 'text-white', 'border-white/50');
+                btn.classList.remove('bg-gold', 'text-white', 'border-transparent', 'hover:bg-gold-dark');
+            }
+        });
+
+        // 2. Animação de Revelação no Scroll (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+        const revealOptions = { threshold: 0.15, rootMargin: "0px 0px -50px 0px" };
+        const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 3. Lógica para controles de vídeo no mobile
+        const video = document.getElementById('mainVideo');
+        video.addEventListener('click', function() {
+            if (this.hasAttribute('controls')) {
+                this.removeAttribute('controls');
+            } else {
+                this.setAttribute('controls', 'controls');
+            }
+        });
+    </script>
+</body>
+</html>
